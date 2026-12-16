@@ -22,7 +22,6 @@ I build AI agents and RAG that don't break production — on React, React Native
 - **[Borderless AI](https://borderless.ghulam-mustafa.com)** — visa eligibility checker + AI assistant. Rules in code, RAG (pgvector) for explanations. 1,454 pathways modeled across 70+ countries; live checker covers 14 regions.
 - **[OmniBid](https://omnibid.ghulam-mustafa.com)** — checks freelance job posts for scams and verifies proposal claims against a frozen profile. 96.4% on a 28-case eval, 80% on a harder 125-case eval — both published.
 - **[DevFix](https://devfix.ghulam-mustafa.com)** — CLI agent that diagnoses broken dev environments in a Docker sandbox and only applies a patch after build/test checks pass.
-- **[Malaysia Student Journey](https://guide.ghulam-mustafa.com)** — free interactive student-visa guide for Malaysia, in English, Urdu and Roman Urdu. Built for the student community; original guide by Syed Faizan Haider.
 
 **More builds:** TownshipPulse (multimodal infrastructure triage prototype — Vision, duplicate clustering, weather escalation) · ASEAN POC-Architect (vendor-matching engine with compliance gates, 28/28 tests) · LeadIQ AI (B2B lead pipeline — Turborepo, NestJS, Redis/BullMQ, Stripe usage ledger) · Agentic Business OS (LLM statement parsing with double-entry accounting checks and human review queues)
 
