@@ -2,7 +2,7 @@
 
 **AI Engineer · Senior Full-Stack & Mobile Engineer**
 
-I build AI agents and RAG that don't break production — on React, React Native, Next.js and Node.js, 5+ years. Previously Lumida Wealth and Udhaar Book (100K+ users). Now running GM Labs and open to the right senior role. Based in Kuala Lumpur, working remote.
+I build AI agents and RAG that don't break production — on React, React Native, Next.js and Node.js, 6 years. Previously Lumida Wealth and Udhaar Book (100K+ users). Now running GM Labs and open to the right senior role. Based in Kuala Lumpur, working remote.
 
 [Portfolio](https://ghulam-mustafa.com) · [GM Labs](https://agency.ghulam-mustafa.com) · [LinkedIn](https://linkedin.com/in/ghulam909) · [Book a 15-min call](https://cal.com/ghulam-mustafa-ecxxcu/15min)
 
